@@ -1,0 +1,4 @@
+invoice_no,supplier,invoice_date,sku,product_name,quantity,unit_price
+SUP-INV-2026-001,Demo Electronics Supplier,2026-12-10,FAN-001,Ceiling Fan,5,2350
+SUP-INV-2026-001,Demo Electronics Supplier,2026-12-10,MIX-002,Mixer Grinder,3,3100
+SUP-INV-2026-001,Demo Electronics Supplier,2026-12-10,TV-003,LED Television 32 inch,2,12400
